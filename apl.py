@@ -1,6 +1,9 @@
 import streamlit as st
 from itertools import islice
 
+
+st.set_page_config(page_title = "Aplovolika - nice")
+
 def exp(dict, n):
     i, j = next(islice(dict.items(), n, n + 1))
     with st.expander(i):
