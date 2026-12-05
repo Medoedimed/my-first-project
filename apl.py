@@ -502,7 +502,7 @@ by APLOVOLIKA
 
 
 
-if q == 'Aplovolika':
+if q == 'Aplovolika': #I'm going back
     #st.write('adsf')
 
     
@@ -525,7 +525,7 @@ if q == 'Aplovolika':
     with ta3:
         with st.expander('8.ИНВЕСТИЦИИ'):
             ap8()
-#I'm going back
+
         with st.expander('9.СИМ-КАРТА Т-БАНКА'):
             ap9()
         with st.expander('11.ЯНДЕКС-ПОИСК'):
@@ -587,8 +587,9 @@ if q == 'Aplovolika':
 
 
 elif q == 'Авито перепродажи, обучение':
-    hea('Coming soon...')
-
+    hea('Testing...')
+    with st.expander('КУРС ПО ПЕРЕПРОДАЖАМ НА АВИТО')
+        apl1()
 
 
 elif q == 'WB-Курьер, обучение':
