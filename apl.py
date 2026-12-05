@@ -588,7 +588,7 @@ if q == 'Aplovolika': #I'm going back
 
 elif q == 'Авито перепродажи, обучение':
     hea('Testing...')
-    with st.expander('КУРС ПО ПЕРЕПРОДАЖАМ НА АВИТО')
+    with st.expander('КУРС ПО ПЕРЕПРОДАЖАМ НА АВИТО'):
         apl1()
 
 
