@@ -807,7 +807,7 @@ def apl7():
         exp(dict2, 16)
         exp(dict2, 17)
         exp(dict2, 18)
-        exp(dict2, 19)
+        #exp(dict2, 19)
         mar('[ПРОВЕРКА ЗНАНИЙ ПО ПУНКТУ/ДОМАШНЕЕ ЗАДАНИЕ](https://aplovolika.github.io/Aplovolika/)')
     
 def apl8():
