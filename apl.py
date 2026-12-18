@@ -1211,11 +1211,12 @@ Telegram - это самое опасное место для поиска по�
         exp(dict2, 26)
         exp(dict2, 27)
         ima('ап1/ap (11).jpg')
+
+    with st.expander('ИНСТРУКЦИЯ ПО ПОИСКУ ТОВАРОВ С НИЗКИМИ ЦЕНАМИ'):
         exp(dict2, 28)
         exp(dict2, 29)
         exp(dict2, 30)
         exp(dict2, 31)
-
 
 
 def apl8():
