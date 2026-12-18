@@ -972,7 +972,7 @@ Telegram - это самое опасное место для поиска по�
         exp(dict2, 24)
         ima('ап1/ap (10).jpg')
         exp(dict2, 25)
-        exp(dict2, 26)
+        #exp(dict2, 26)
         mar('[ПРОВЕРКА ЗНАНИЙ ПО ПУНКТУ/ДОМАШНЕЕ ЗАДАНИЕ](https://aplovolika.github.io/Aplovolika/)')
 
 
