@@ -682,7 +682,7 @@ def apl3():
     mar('[ПРОВЕРКА ЗНАНИЙ ПО ПУНКТУ/ДОМАШНЕЕ ЗАДАНИЕ](https://aplovolika.github.io/Aplovolika/)')
 def apl4():
     ima('ап1/ap (4).jpg')
-    mar(qwerty1)
+    #mar(qwerty1)
 
 
 
