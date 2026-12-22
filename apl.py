@@ -1216,7 +1216,7 @@ Telegram - это самое опасное место для поиска по�
         exp(dict2, 28)
         exp(dict2, 29)
         exp(dict2, 30)
-        exp(dict2, 31)
+       # exp(dict2, 31)
 
 
 def apl8():
