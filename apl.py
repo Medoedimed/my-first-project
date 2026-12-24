@@ -2274,20 +2274,31 @@ def apl18():
 def apl19():
     ima('ап1/ap (33).jpg')
     mar(qwerty6)
-def apl19():
+def apl20():
     ima('ап1/ap (35).jpg')
     mar('*Факторы, которые влияют на прибыль. Трудно продать то, что плохо преподносят')
-    
-
-
-
-
-
-
-
-
-
-
+    exp(dict2, 60)
+    exp(dict2, 61)
+    exp(dict2, 62)
+    exp(dict2, 63)
+    exp(dict2, 64)
+    exp(dict2, 65)
+    exp(dict2, 66)
+def apl21():
+    ima('ап1/ap (36).jpg')
+    mar('*Лучшие фишки опытных продавцов*')
+    exp(dict2, 67)
+    exp(dict2, 68)
+    exp(dict2, 69)
+    exp(dict2, 70)
+    mar('[ПРОВЕРКА ЗНАНИЙ ПО ПУНКТУ/ДОМАШНЕЕ ЗАДАНИЕ](https://aplovolika.github.io/Aplovolika/)')
+def apl22():
+    ima('ап1/ap (38).jpg')
+    mar('*Как не остаться с ненужным товаром на руках*')
+    exp(dict2, 71)
+    exp(dict2, 72)
+    exp(dict2, 73)
+    mar('[ПРОВЕРКА ЗНАНИЙ ПО ПУНКТУ/ДОМАШНЕЕ ЗАДАНИЕ](https://aplovolika.github.io/Aplovolika/)')
 
 
 
