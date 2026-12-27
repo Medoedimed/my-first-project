@@ -3154,6 +3154,7 @@ if q == 'Aplovolika': #I'm going back
     hea('test part')
     aplo1()
     aplo2()
+    aplo3()
 elif q == 'Авито перепродажи, обучение':
     #hea('Testing...')
     with st.expander('КУРС ПО ПЕРЕПРОДАЖАМ НА АВИТО'):
