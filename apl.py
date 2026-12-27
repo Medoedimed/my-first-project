@@ -2947,10 +2947,10 @@ if q == 'Aplovolika': #I'm going back
 
 elif q == 'Авито перепродажи, обучение':
     #hea('Testing...')
-    with st.expander('**СПРАВОЧНИК ПО КАНАЛУ**'):
-        apl31
     with st.expander('КУРС ПО ПЕРЕПРОДАЖАМ НА АВИТО'):
         apl0()
+    with st.expander('**СПРАВОЧНИК ПО КАНАЛУ**'):
+        apl31()
     with st.expander('1) КАК ПРАВИЛЬНО ПОДБИРАТЬ ТОВАР ДЛЯ ПЕРЕПРОДАЖ:'):
         apl1()
     with st.expander('2) ОПРЕДЕЛИТЕСЬ С ВАШЕЙ ЦЕЛЕВОЙ АУДИТОРИЕЙ:'):
