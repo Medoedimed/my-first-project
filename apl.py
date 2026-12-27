@@ -3093,8 +3093,8 @@ if q == 'Aplovolika': #I'm going back
             else:
                 st.toast('ответ - натуральное число')
     hea('test part')
-	aplo1()
-	aplo2()
+    aplo1()
+    aplo2()
 elif q == 'Авито перепродажи, обучение':
     #hea('Testing...')
     with st.expander('КУРС ПО ПЕРЕПРОДАЖАМ НА АВИТО'):
