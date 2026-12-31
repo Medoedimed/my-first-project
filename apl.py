@@ -3698,13 +3698,13 @@ if q == 'Aplovolika': #I'm going back
     aplo4()
     aplo5()
     aplo6()
-	aplo7()
+    aplo7()
     aplo8()
     aplo9()
     aplo10()
     aplo11()
     aplo12()
-	aplo13()
+    aplo13()
 elif q == 'Авито перепродажи, обучение':
     #hea('Testing...')
     with st.expander('КУРС ПО ПЕРЕПРОДАЖАМ НА АВИТО'):
